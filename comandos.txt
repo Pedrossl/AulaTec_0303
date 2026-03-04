@@ -1,0 +1,5 @@
+npm init -y
+npm install express mysql2
+npm install -D typescript ts-node-dev @types/express @types/node
+npm install knex --save
+npx tsc --init
